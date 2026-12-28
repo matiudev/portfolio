@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://matiudev.cl/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=F97316&center=true&vCenter=true&width=640&height=80&lines=Hola%2C+soy+matiudev+%F0%9F%91%8B;Creo+webs+y+apps+m%C3%B3viles;Este+es+mi+portafolio" alt="Hola, soy matiudev. Creo webs y apps móviles. Este es mi portafolio" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=F97316&center=true&vCenter=true&width=640&height=80&lines=Hola%2C+soy+matiudev+%F0%9F%91%8B;Desarrollo+webs+y+apps+m%C3%B3viles;Este+es+mi+portafolio" alt="Hola, soy matiudev. Desarrollo webs y apps móviles. Este es mi portafolio" />
   </a>
 </p>
 
