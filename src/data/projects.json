@@ -1,0 +1,26 @@
+[
+  {
+    "title": "CashFlow - Tus finanzas bajo control",
+    "description": "App móvil de finanzas personales que reúne cuentas, tarjetas de crédito con cuotas, presupuestos y pagos recurrentes con avisos. Los datos se sincronizan en la nube y los gráficos muestran en qué se va el dinero.",
+    "link": "https://cashflow.matiudev.cl/",
+    "image": "/projects/cashflow.webp",
+    "tags": [
+      "REACT_NATIVE",
+      "EXPO",
+      "SUPABASE",
+      "TAILWIND"
+    ]
+  },
+  {
+    "title": "Mi Negocio - Ventas y clientes desde el celular",
+    "description": "App móvil para que pequeños negocios registren ventas, productos y clientes, con gráficos y rankings. Funciona sin internet y sin crear cuentas: los datos se quedan en el teléfono.",
+    "link": "https://minegocio.matiudev.cl/",
+    "github": "https://github.com/matiudev/Mi-Negocio",
+    "image": "/projects/mi-negocio.webp",
+    "tags": [
+      "REACT_NATIVE",
+      "EXPO",
+      "TAILWIND"
+    ]
+  }
+]

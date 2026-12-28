@@ -1,0 +1,40 @@
+---
+import Layout from "@/layouts/Layout.astro"
+
+import AboutMe from "@/components/AboutMe.astro"
+import CodeDots from "@/components/icons/CodeDots.astro"
+import UserHeart from "@/components/icons/UserHeart.astro"
+import Projects from "@/components/Projects.astro"
+import SectionContainer from "@/components/SectionContainer.astro"
+import Hero from "@/components/Hero.astro"
+import TitleSection from "@/components/TitleSection.astro"
+---
+
+<Layout
+  title="matiudev - Desarrollador web y de apps móviles en Iquique, Chile"
+  description="Portafolio de Matías García (matiudev), desarrollador web y de apps móviles en Iquique, Chile. Convierto ideas en productos rápidos, claros y fáciles de usar."
+>
+  <main class="px-4">
+    <SectionContainer class="py-16 md:py-36">
+      <Hero>
+    </Hero>
+    </SectionContainer>
+    <div class="space-y-24">
+    <SectionContainer id="proyectos">
+      <TitleSection>
+        <CodeDots class="size-7" />
+        Proyectos
+      </TitleSection>
+      <Projects />
+    </SectionContainer>
+
+    <SectionContainer id="sobre-mi">
+      <TitleSection>
+        <UserHeart class="size-8" />
+        Sobre mí
+      </TitleSection>
+      <AboutMe />
+    </SectionContainer>
+  </div>
+  </main>
+</Layout>
