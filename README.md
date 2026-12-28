@@ -1,11 +1,14 @@
 <p align="center">
   <a href="https://matiudev.cl/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=F97316&center=true&vCenter=true&width=640&height=80&lines=Hola%2C+soy+matiudev+%F0%9F%91%8B;Desarrollo+webs+y+apps+m%C3%B3viles;Este+es+mi+portafolio" alt="Hola, soy matiudev. Desarrollo webs y apps móviles. Este es mi portafolio" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=FFFFFF&center=true&vCenter=true&width=640&height=80&lines=Hola%2C+soy+matiudev+%F0%9F%91%8B;Desarrollo+webs+y+apps+m%C3%B3viles;Este+es+mi+portafolio" />
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=000000&center=true&vCenter=true&width=640&height=80&lines=Hola%2C+soy+matiudev+%F0%9F%91%8B;Desarrollo+webs+y+apps+m%C3%B3viles;Este+es+mi+portafolio" alt="Hola, soy matiudev. Desarrollo webs y apps móviles. Este es mi portafolio" />
+    </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://matiudev.cl/"><img src="https://img.shields.io/badge/Portafolio-matiudev.cl-F97316?style=flat-square&labelColor=000000" alt="Portafolio: matiudev.cl" /></a>
+  <a href="https://matiudev.cl/"><img src="https://img.shields.io/badge/Portafolio-matiudev.cl-000000?style=flat-square&labelColor=24292F" alt="Portafolio: matiudev.cl" /></a>
   <a href="mailto:matiiasalberto.22@gmail.com"><img src="https://img.shields.io/badge/Email-Escr%C3%ADbeme-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=B71C1C" alt="Escríbeme un email" /></a>
 </p>
 
